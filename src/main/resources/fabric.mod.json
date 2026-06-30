@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "minecarts_load_chunks",
+  "version": "${version}",
+  "name": "Minecarts Load Chunks",
+  "description": "A minecart with some velocity will load chunks",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/minecarts_load_chunks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.devdude.minecarts_load_chunks.MinecartsLoadChunks"
+    ]
+  },
+  "mixins": [
+    "minecarts_load_chunks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
